@@ -6,4 +6,8 @@
 
   [![](TheLampOfBrinewick/TheLampOfBrinewick.jpeg)](/TheLampOfBrinewick/README.md)
 
+  ---
+
+  [![](TheLampOfBrinewick/TheLampOfBrinewick-II.jpeg)](/TheLampOfBrinewick-II/README.md)
+
 </div>
