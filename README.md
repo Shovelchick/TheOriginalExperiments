@@ -8,6 +8,6 @@
 
   ---
 
-  [![](TheLampOfBrinewick/TheLampOfBrinewick-II.jpeg)](/TheLampOfBrinewick-II/README.md)
+  [![](TheLampOfBrinewick-II/TheLampOfBrinewick-II.jpeg)](/TheLampOfBrinewick-II/README.md)
 
 </div>
