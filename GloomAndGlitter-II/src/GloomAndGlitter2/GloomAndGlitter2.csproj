@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>$(GgTargetFramework)</TargetFramework>
+    <RollForward>Major</RollForward>
+    <AssemblyName>GloomAndGlitter2</AssemblyName>
+    <RootNamespace>GloomAndGlitter2</RootNamespace>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <Version>0.0.1</Version>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MonoGame.Framework.DesktopGL" Version="3.8.6.1" />
+    <None Update="Content/Fancy/*.png" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="GloomAndGlitter2.Tests" />
+  </ItemGroup>
+
+</Project>

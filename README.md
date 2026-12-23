@@ -4,10 +4,18 @@
 
 ---
 
-  [![](TheLampOfBrinewick/TheLampOfBrinewick.jpeg)](/TheLampOfBrinewick/README.md)
+[![](GloomAndGlitter/GloomAndGlitter.jpeg)](/GloomAndGlitter/README.md)
 
-  ---
+---
 
-  [![](TheLampOfBrinewick-II/TheLampOfBrinewick-II.jpeg)](/TheLampOfBrinewick-II/README.md)
+[![](GloomAndGlitter-II/GloomAndGlitter-II.jpeg)](/GloomAndGlitter-II/README.md)
+
+---
+
+[![](TheLampOfBrinewick/TheLampOfBrinewick.jpeg)](/TheLampOfBrinewick/README.md)
+
+---
+
+[![](TheLampOfBrinewick-II/TheLampOfBrinewick-II.jpeg)](/TheLampOfBrinewick-II/README.md)
 
 </div>

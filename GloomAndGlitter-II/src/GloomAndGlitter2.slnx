@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GloomAndGlitter2/GloomAndGlitter2.csproj" />
+  <Project Path="GloomAndGlitter2.Tests/GloomAndGlitter2.Tests.csproj" />
+</Solution>
