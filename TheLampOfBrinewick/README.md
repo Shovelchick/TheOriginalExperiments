@@ -1,9 +1,11 @@
-# The Lamp of Brinewick
+<div align="center">
 
-[![Release 0.0.3](https://img.shields.io/badge/Release%2FVersion-0.0.3-teal)](docs/CHANGELOG.md)
-![Alpha](https://img.shields.io/badge/Stage-Alpha-red)
+![](TheLampOfBrinewick.jpeg)
+
+[![Release 0.0.3](https://img.shields.io/badge/Version-0.0.3-teal)](docs/CHANGELOG.md)
 [![Apache 2.0 License](https://img.shields.io/badge/License-Apache%202.0-blue)](LICENSE)
-![Platforms](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
+
+</div>
 
 A small, funny point-and-click adventure about a lighthouse that has gone dark.
 
