@@ -11,6 +11,7 @@
 | Footballs | Sports |
 | Gloom & Glitter | Metroidvania |
 | Gloom & Glitter II | Metroidvania |
+| NOXXAZ | Shooter |
 | Racing Street! | Racing |
 | Racing Street! 2! | Racing |
 | Sanctum of Ashes | AARPG |
