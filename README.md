@@ -12,6 +12,9 @@
 | Gloom & Glitter II | Metroidvania |
 | Racing Street! | Racing |
 | Racing Street! 2! | Racing |
+| Sanctum of Ashes | AARPG |
+| Sanctum of Ashes II | AARPG |
+| Survive This! | Survivor |
 | The Lamp of Brinewick | Point and click |
 | The Lamp of Brinewick II | Point and click |
 
