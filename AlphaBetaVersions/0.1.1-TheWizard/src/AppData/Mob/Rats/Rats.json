@@ -1,0 +1,20 @@
+{
+  "name": "Rats",
+  "description": "Just your standard vermin.",
+  "deck": [
+    { "card": "rat", "copies": 4 },
+    { "card": "gutter-rat", "copies": 4 },
+    { "card": "sewer-rat", "copies": 4 },
+    { "card": "brown-rat", "copies": 4 },
+    { "card": "biting-rat", "copies": 4 },
+    { "card": "cellar-rat", "copies": 4 },
+    { "card": "plague-rat", "copies": 4 },
+    { "card": "bloated-rat", "copies": 4 },
+    { "card": "dire-rat", "copies": 4 },
+    { "card": "rat-king", "copies": 4 }
+  ],
+  "behavior": {
+    "castPriority": [ "HighestCost", "HighestAttack", "HighestDefense" ],
+    "slotPreference": [ "Destroy", "Open", "Other" ]
+  }
+}

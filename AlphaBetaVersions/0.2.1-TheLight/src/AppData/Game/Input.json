@@ -1,0 +1,7 @@
+{
+  "skip": { "keys": [ "Space", "Enter" ], "buttons": [ "Start" ] },
+  "quit": { "keys": [ "Escape" ], "buttons": [ "Back" ] },
+  "fullScreen": { "keys": [ "F11" ], "buttons": [], "chords": [ [ "LeftControl", "LeftWindows", "F" ], [ "RightControl", "LeftWindows", "F" ] ] },
+  "confirm": { "keys": [ "Enter", "Y" ], "buttons": [ "A" ] },
+  "cancel": { "keys": [ "Escape", "N" ], "buttons": [ "B", "Back" ] }
+}

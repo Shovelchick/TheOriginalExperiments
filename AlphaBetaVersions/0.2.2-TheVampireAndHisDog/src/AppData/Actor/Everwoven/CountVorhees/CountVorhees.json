@@ -1,0 +1,30 @@
+{
+  "name": "Count Vorhees",
+  "colors": ["Purple", "White"],
+  "title": "",
+  "description": "An ancient vampire lord who defends the illuminated settlements of Gracklecote alongside his golden retriever, Jeffery.",
+  "biography": "Centuries ago, Count Vorhees fell in love with a woman from a village in Gracklecote. Through her, he grew attached to the people he might once have regarded as prey. He has defended their settlements ever since.\n\nVorhees and Jeffery now stand between the remaining illuminated towns and Dronningen's monster alliance. If she has her way, The Darkness will cover all of Gracklecote.",
+  "deck": [
+    { "card": "UNLT-Lantern_Templar", "copies": 3 },
+    { "card": "UNLT-Radiant_Chorister", "copies": 2 },
+    { "card": "UNLT-Ivory_Sentry", "copies": 3 },
+    { "card": "UNLT-Ivory_Marshal", "copies": 2 },
+    { "card": "UNLT-Bannered_Sentry", "copies": 2 },
+    { "card": "UNLT-Warded_Steward", "copies": 1 },
+    { "card": "UNLT-Barrow_Cultist", "copies": 3 },
+    { "card": "UNLT-Midnight_Carrion", "copies": 2 },
+    { "card": "UNLT-Wretched_Vampire", "copies": 3 },
+    { "card": "UNLT-Nether_Phantom", "copies": 2 },
+    { "card": "UNLT-Murk_Gravedigger", "copies": 1 },
+    { "card": "UNLT-Nether_Warlock", "copies": 1 },
+    { "card": "UNLT-Rotbound_Cultist", "copies": 1 },
+    { "card": "UNLT-Restore_the_Candle", "copies": 2 },
+    { "card": "UNLT-Kindle_Trumpet", "copies": 2 },
+    { "card": "UNLT-Uplift_the_Chalice", "copies": 2 },
+    { "card": "UNLT-Rally_the_Halo", "copies": 1 },
+    { "card": "UNLT-Curse_Thorn", "copies": 2 },
+    { "card": "UNLT-Hex_the_Grave", "copies": 2 },
+    { "card": "UNLT-Wither_the_Crow", "copies": 2 },
+    { "card": "UNLT-Drain_the_Ash", "copies": 1 }
+  ]
+}

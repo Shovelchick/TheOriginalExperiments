@@ -1,0 +1,25 @@
+{
+  "name": "Sir Roderick",
+  "title": "The Fearless",
+  "description": "Known as the Fearless, Sir Roderick stands between the Kingdom of Cravenwest and the ancient dragon Abbazagorath.",
+  "biography": "Roderick was born a peasant and served as a squire in his youth. He earned his knighthood through years of service and became so close to King Earle Cravenwest that the king regards him almost as a son.\n\nFrom the summit of Mount Abbazagorath, an ancient dragon threatens the kingdom. Roderick is prepared to stand between the dragon and the people of Cravenwest.",
+  "deck": [
+    { "card": "candle-acolyte", "copies": 3 },
+    { "card": "shield-maiden", "copies": 3 },
+    { "card": "temple-guard", "copies": 3 },
+    { "card": "hearth-warden", "copies": 3 },
+    { "card": "lantern-knight", "copies": 3 },
+    { "card": "sunlit-paladin", "copies": 3 },
+    { "card": "cloister-sentinel", "copies": 3 },
+    { "card": "radiant-templar", "copies": 2 },
+    { "card": "bulwark-captain", "copies": 2 },
+    { "card": "dawn-champion", "copies": 2 },
+    { "card": "cathedral-warden", "copies": 2 },
+    { "card": "high-paladin", "copies": 2 },
+    { "card": "archangel-vanguard", "copies": 1 },
+    { "card": "hold-the-line", "copies": 2 },
+    { "card": "healing-light", "copies": 2 },
+    { "card": "raise-shields", "copies": 2 },
+    { "card": "sanctified-armor", "copies": 2 }
+  ]
+}

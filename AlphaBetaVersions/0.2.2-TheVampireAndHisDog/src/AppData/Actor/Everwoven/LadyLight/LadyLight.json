@@ -1,0 +1,29 @@
+{
+  "name": "Lady Light",
+  "colors": ["White"],
+  "title": "",
+  "description": "A superhero who leads the Hammers of Justice in defense of Beacon City.",
+  "voice": "LadyLight",
+  "lines": [ "Stay behind me. Beacon City is not falling tonight.", "The Hammers of Justice never back down!", "Light will always find a way through the dark." ],
+  "biography": "Lady Light leads the Hammers of Justice, a loose group of superheroes united by a commitment to protecting the people of Beacon City. They defend a metropolis of nearly ten million people, where crime and corruption run deep.\n\nAmong their most dangerous opponents is Machete, a group of supervillains spreading fear and chaos across the city. Lady Light stands at the forefront of the Hammers’ efforts to stop them.",
+  "deck": [
+    { "card": "UNLT-Lantern_Templar", "copies": 3 },
+    { "card": "UNLT-Radiant_Chorister", "copies": 3 },
+    { "card": "UNLT-Gilded_Almoner", "copies": 3 },
+    { "card": "UNLT-Stalwart_Paladin", "copies": 3 },
+    { "card": "UNLT-Ivory_Sentry", "copies": 3 },
+    { "card": "UNLT-Ivory_Marshal", "copies": 3 },
+    { "card": "UNLT-Bannered_Sentry", "copies": 3 },
+    { "card": "UNLT-Warded_Steward", "copies": 2 },
+    { "card": "UNLT-Dawnlit_Beacon", "copies": 2 },
+    { "card": "UNLT-Vigil_Vestal", "copies": 2 },
+    { "card": "UNLT-Chaste_Vestal", "copies": 1 },
+    { "card": "UNLT-Rally_the_Halo", "copies": 2 },
+    { "card": "UNLT-Ward_the_Eclipse", "copies": 2 },
+    { "card": "UNLT-Uplift_the_Chalice", "copies": 2 },
+    { "card": "UNLT-Restore_the_Candle", "copies": 2 },
+    { "card": "UNLT-Kindle_Trumpet", "copies": 2 },
+    { "card": "UNLT-Soothe_the_Bell", "copies": 1 },
+    { "card": "UNLT-Hallow_the_Lantern", "copies": 1 }
+  ]
+}

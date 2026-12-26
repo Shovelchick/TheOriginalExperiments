@@ -1,0 +1,68 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <LangVersion>15.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RollForward>Major</RollForward>
+    <AssemblyName>TheWizard</AssemblyName>
+    <Version>1.0.0.0</Version>
+    <RootNamespace>TheWizard</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <PublishReadyToRun>false</PublishReadyToRun>
+    <TieredPGO>true</TieredPGO>
+  </PropertyGroup>
+
+  <!--
+    Publishing makes a self-contained executable and, beside it, AppData.pak. The .NET runtime, native
+    libraries and content are inside the executable, and are unpacked to a temporary folder when the game
+    starts. AppData is not: it is zipped into AppData.pak, which the game unpacks beside itself the first
+    time it runs (see Data/AppDataFolder.cs).
+    These settings apply to "dotnet publish" only, so builds keep AppData as editable files.
+    Pick the platform with -r win-x64, osx-arm64 or osx-x64; without it, the current one is used.
+  -->
+  <PropertyGroup Condition="'$(_IsPublishing)' == 'true'">
+    <UseCurrentRuntimeIdentifier Condition="'$(RuntimeIdentifier)' == ''">true</UseCurrentRuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <IncludeAllContentForSelfExtract>true</IncludeAllContentForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <DebugType>embedded</DebugType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MonoGame.Framework.DesktopGL" Version="3.8.*" />
+    <PackageReference Include="MonoGame.Content.Builder.Task" Version="3.8.*" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <MonoGameContentReference Include="Content\Content.mgcb" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="TheWizard.Tests" />
+  </ItemGroup>
+
+  <!-- The files that define the game, copied beside a built executable. Publishing packs them instead. -->
+  <ItemGroup>
+    <None Update="AppData\**\*" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="Never" />
+  </ItemGroup>
+
+  <!-- The Dungine video is the source of the splash's frames and sound. The game does not play it. -->
+  <Target Name="PackAppData" AfterTargets="Publish">
+    <PropertyGroup>
+      <PakStaging>$(IntermediateOutputPath)pak/</PakStaging>
+    </PropertyGroup>
+    <ItemGroup>
+      <PakFile Include="AppData/**/*" Exclude="AppData/Dungine/Dungine-Intro.mp4" />
+    </ItemGroup>
+    <!-- Staged afresh, so that a file since removed from AppData does not stay in the pack. -->
+    <RemoveDir Directories="$(PakStaging)" />
+    <Copy SourceFiles="@(PakFile)" DestinationFiles="@(PakFile->'$(PakStaging)%(RecursiveDir)%(Filename)%(Extension)')" />
+    <ZipDirectory SourceDirectory="$(PakStaging)" DestinationFile="$(PublishDir)AppData.pak" Overwrite="true" />
+  </Target>
+
+</Project>

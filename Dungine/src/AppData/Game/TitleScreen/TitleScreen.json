@@ -1,0 +1,25 @@
+{
+  "backgroundColor": "#FFFFFF",
+  "title": "Dungine v0.3.0",
+  "titleFont": "Game/Fonts/UiFont.json",
+  "titleColor": "#000000",
+  "titleHeightFraction": 0.14,
+  "maxTitleWidthFraction": 0.9,
+  "appearanceSound": "Game/TitleScreen/Clunk.wav",
+  "menuButtons": {
+    "font": "Game/Fonts/UiFont.json",
+    "delaySeconds": 3,
+    "heightFraction": 0.12,
+    "maxSpaceFraction": 0.7,
+    "gapFraction": 0.2,
+    "maxRowWidthFraction": 0.95,
+    "fill": "#000000",
+    "textColor": "#FFFFFF",
+    "buttons": [
+      { "text": "New Game", "action": "Play" },
+      { "text": "Load Game" },
+      { "text": "Settings" },
+      { "text": "Quit", "action": "Quit" }
+    ]
+  }
+}

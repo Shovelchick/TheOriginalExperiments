@@ -1,0 +1,14 @@
+{
+  "cards": [
+    { "id": "placeholder-01", "name": "Placeholder A", "cost": 1, "attack": 1, "defense": 1 },
+    { "id": "placeholder-02", "name": "Placeholder B", "cost": 1, "attack": 1, "defense": 2 },
+    { "id": "placeholder-03", "name": "Placeholder C", "cost": 2, "attack": 2, "defense": 2 },
+    { "id": "placeholder-04", "name": "Placeholder D", "cost": 2, "attack": 1, "defense": 4 },
+    { "id": "placeholder-05", "name": "Placeholder E", "cost": 3, "attack": 3, "defense": 2 },
+    { "id": "placeholder-06", "name": "Placeholder F", "cost": 3, "attack": 2, "defense": 4 },
+    { "id": "placeholder-07", "name": "Placeholder G", "cost": 4, "attack": 4, "defense": 3 },
+    { "id": "placeholder-08", "name": "Placeholder H", "cost": 4, "attack": 3, "defense": 5 },
+    { "id": "placeholder-09", "name": "Placeholder I", "cost": 5, "attack": 5, "defense": 5 },
+    { "id": "placeholder-10", "name": "Placeholder J", "cost": 6, "attack": 6, "defense": 6 }
+  ]
+}

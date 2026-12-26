@@ -1,0 +1,10 @@
+{
+  "backgroundColor": "#FFFFFF",
+  "textColor": "#000000",
+  "buttonColor": "#000000",
+  "buttonTextColor": "#FFFFFF",
+  "font": "Game/Fonts/DisplayFont.json",
+  "columns": 6,
+  "rows": 2,
+  "zoomHeightFraction": 0.92
+}

@@ -1,0 +1,14 @@
+{
+  "player": {
+    "character": "Actor/SirRoderick/SirRoderick.json",
+    "portrait": "Actor/SirRoderick/SirRoderick-Portrait.png",
+    "cards": "Cards/PlaceholderCards.json",
+    "deck": "Cards/PlaceholderDeck.json"
+  },
+  "opponent": {
+    "character": "Mob/Rats/Rats.json",
+    "portrait": "Mob/Rats/Rats-Portrait.png",
+    "cards": "Cards/PlaceholderCards.json",
+    "deck": "Cards/PlaceholderDeck.json"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "startingLife": 20,
+  "boardSlots": 5,
+  "openingHandSize": 7,
+  "deckSize": 40,
+  "manaWellStart": 1,
+  "manaWellIncrease": 1,
+  "cardsDrawnPerTurn": 1,
+  "castingSpendsMana": false,
+  "firstSide": "Player",
+  "firstSideDrawsOnFirstTurn": true,
+  "newCardsCanAttack": true
+}

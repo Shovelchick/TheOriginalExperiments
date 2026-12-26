@@ -1,0 +1,20 @@
+{
+  "name": "Zombies",
+  "description": "A walking corpse in tattered clothes.",
+  "deck": [
+    { "card": "crawling-zombie", "copies": 4 },
+    { "card": "zombie", "copies": 4 },
+    { "card": "shambling-zombie", "copies": 4 },
+    { "card": "rotting-zombie", "copies": 4 },
+    { "card": "zombie-guard", "copies": 4 },
+    { "card": "zombie-soldier", "copies": 4 },
+    { "card": "grave-zombie", "copies": 4 },
+    { "card": "armored-zombie", "copies": 4 },
+    { "card": "zombie-brute", "copies": 4 },
+    { "card": "zombie-colossus", "copies": 4 }
+  ],
+  "behavior": {
+    "castPriority": [ "HighestCost", "HighestAttack", "HighestDefense" ],
+    "slotPreference": [ "Destroy", "Open", "Other" ]
+  }
+}

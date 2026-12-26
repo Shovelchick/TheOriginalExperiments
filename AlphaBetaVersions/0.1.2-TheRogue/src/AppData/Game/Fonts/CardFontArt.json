@@ -1,0 +1,15 @@
+{
+  "font": "Consolas",
+  "bold": true,
+  "sizes": [ 16, 24, 48 ],
+  "atlasWidth": 512,
+  "file": "Game/Fonts/CardFont.json",
+  "characters": [
+    " !\"#$%&'()*+,-./0123456789:;<=>?",
+    "@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_",
+    "`abcdefghijklmnopqrstuvwxyz{|}~",
+    "‘’“”–—…",
+    "ÀÁÂÄÇÈÉÊËÌÍÎÏÑÒÓÔÖÙÚÛÜ",
+    "ßàáâäçèéêëìíîïñòóôöùúûü"
+  ]
+}

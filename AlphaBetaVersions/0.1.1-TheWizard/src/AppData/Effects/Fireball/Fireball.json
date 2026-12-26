@@ -1,0 +1,13 @@
+{
+  "flightSeconds": 0.6,
+  "arcHeight": 90,
+  "projectile": { "image": "Effects/Fireball/Ball.png", "startSize": 96, "endSize": 148, "turnDegreesPerSecond": 0, "alignToFlight": true },
+  "trail": { "image": "Effects/Fireball/Smoke.png", "count": 15, "spacingSeconds": 0.019, "size": 66 },
+  "explosionSeconds": 0.6,
+  "bursts": [
+    { "image": "Effects/Fireball/Smoke.png", "startSize": 86, "endSize": 207, "delaySeconds": 0.065, "turnDegrees": -20 },
+    { "image": "Effects/Fireball/Burst.png", "startSize": 87, "endSize": 231, "delaySeconds": 0, "turnDegrees": 19, "durationSeconds": 0.35 },
+    { "image": "Effects/Fireball/Flash.png", "startSize": 105, "endSize": 192, "delaySeconds": 0, "turnDegrees": 0, "durationSeconds": 0.13 }
+  ],
+  "sparks": { "image": "Effects/Fireball/Ember.png", "count": 26, "distance": 160, "size": 19 }
+}

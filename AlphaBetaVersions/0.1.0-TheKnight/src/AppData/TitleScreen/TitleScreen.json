@@ -1,0 +1,14 @@
+{
+  "backgroundColor": "#FFFFFF",
+  "topWordImage": "TitleScreen/The.png",
+  "mainWordImage": "TitleScreen/Knight.png",
+  "mainWordWidthFraction": 0.9,
+  "maxHeightFraction": 0.9,
+  "wordGapFraction": 0.45,
+  "playButton": {
+    "image": "TitleScreen/PlayButton.png",
+    "delaySeconds": 3,
+    "heightFraction": 0.12,
+    "maxSpaceFraction": 0.7
+  }
+}

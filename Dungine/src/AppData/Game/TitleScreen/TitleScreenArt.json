@@ -1,0 +1,17 @@
+{
+  "font": "Game/Fonts/FiligreeFont.json",
+  "textColor": "#000000",
+  "referenceWord": { "text": "DARKNESS", "imageWidth": 2304 },
+  "words": [],
+  "playButton": {
+    "font": "Game/Fonts/DisplayFont.json",
+    "text": "Play",
+    "capText": "Pl",
+    "file": "Game/TitleScreen/PlayButton.png",
+    "imageWidth": 432,
+    "imageHeight": 172,
+    "fontSize": 96,
+    "textColor": "#FFFFFF",
+    "backgroundColor": "#000000"
+  }
+}

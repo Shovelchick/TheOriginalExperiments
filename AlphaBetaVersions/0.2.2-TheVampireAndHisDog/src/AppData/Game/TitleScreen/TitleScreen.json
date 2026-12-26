@@ -1,0 +1,35 @@
+{
+  "backgroundColor": "#FFFFFF",
+  "wordImages": [
+    "Game/TitleScreen/Veil.png",
+    "Game/TitleScreen/Loom.png",
+    "Game/TitleScreen/The.png",
+    "Game/TitleScreen/Vampire.png",
+    "Game/TitleScreen/AndHisDog.png"
+  ],
+  "appearanceSound": "Game/TitleScreen/Clunk.wav",
+  "widestWordWidthFraction": 0.9,
+  "maxHeightFraction": 0.65,
+  "wordGapFraction": 0.2,
+  "headerWordCount": 2,
+  "headerTopFraction": 0.035,
+  "headerWidthFraction": 0.39375,
+  "headerMaxHeightFraction": 0.151875,
+  "headerTitleGapFraction": 0.025,
+  "menuButtons": {
+    "font": "Game/Fonts/DisplayFont.json",
+    "delaySeconds": 3,
+    "heightFraction": 0.12,
+    "maxSpaceFraction": 0.7,
+    "gapFraction": 0.2,
+    "maxRowWidthFraction": 0.95,
+    "fill": "#000000",
+    "textColor": "#FFFFFF",
+    "buttons": [
+      { "text": "New Game", "action": "Play" },
+      { "text": "Load Game" },
+      { "text": "Settings" },
+      { "text": "Quit", "action": "Quit" }
+    ]
+  }
+}

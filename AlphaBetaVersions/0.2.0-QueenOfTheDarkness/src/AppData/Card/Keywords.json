@@ -1,0 +1,16 @@
+{
+  "keywords": [
+    { "name": "Formation", "parameter": "None", "label": "Formation", "reminder": "Can attack or block with other creatures." },
+    { "name": "Quickstrike", "parameter": "None", "label": "Quickstrike", "reminder": "Deals combat damage before creatures without Quickstrike or Doublestrike." },
+    { "name": "Doublestrike", "parameter": "None", "label": "Doublestrike", "reminder": "Deals both Quickstrike and regular combat damage." },
+    { "name": "Aerial", "parameter": "None", "label": "Aerial", "reminder": "Can only be blocked by creatures with Aerial or Intercept." },
+    { "name": "Ward", "parameter": "Color", "label": "Ward {color}", "reminder": "Cannot be damaged, blocked, or targeted by {color} cards." },
+    { "name": "Overrun", "parameter": "None", "label": "Overrun", "reminder": "Deal excess combat damage to a the opponent." },
+    { "name": "Revive", "parameter": "Cost", "label": "Revive {cost}", "reminder": "If this creature would be destroyed, instead remove all damage from it, remove it from combat, and it becomes tired." },
+    { "name": "Alert", "parameter": "None", "label": "Alert", "reminder": "Does not become tired after attacking." },
+    { "name": "Guardian", "parameter": "None", "label": "Guardian", "reminder": "Cannot attack." },
+    { "name": "Intercept", "parameter": "None", "label": "Intercept", "reminder": "Can block creatures with Aerial." },
+    { "name": "Swift", "parameter": "None", "label": "Swift", "reminder": "Can attack the turn it is cast." },
+    { "name": "Lifedrain", "parameter": "None", "label": "Lifedrain", "reminder": "Damage dealt by this creature also causes you to gain that much life." }
+  ]
+}

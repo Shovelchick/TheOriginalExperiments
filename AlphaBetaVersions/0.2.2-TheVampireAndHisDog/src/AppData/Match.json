@@ -1,0 +1,21 @@
+{
+  "campaign": { "afterWin": "Next", "afterLoss": "Restart", "afterFinalWin": "Restart" },
+  "player": {
+    "character": "Actor/Everwoven/CountVorhees/CountVorhees.json",
+    "portrait": "Actor/Everwoven/CountVorhees/CountVorhees-Portrait.png"
+  },
+  "opponents": [
+    {
+      "character": "Actor/Mob/Zombies/Zombies.json",
+      "portrait": "Actor/Mob/Zombies/Zombies-Portrait.png"
+    },
+    {
+      "character": "Actor/Mob/Rats/Rats.json",
+      "portrait": "Actor/Mob/Rats/Rats-Portrait.png"
+    },
+    {
+      "character": "Actor/Mob/Bats/Bats.json",
+      "portrait": "Actor/Mob/Bats/Bats-Portrait.png"
+    }
+  ]
+}

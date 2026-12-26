@@ -1,0 +1,17 @@
+{
+  "flightSeconds": 0.18,
+  "arcHeight": 0,
+  "projectile": null,
+  "trail": null,
+  "explosionSeconds": 0.17,
+  "bursts": [],
+  "sparks": null,
+  "impactSound": "Effects/Zap/Crackle.wav",
+  "electricArc": {
+    "lengthFraction": 0.21,
+    "width": 2.5,
+    "impactRadius": 30,
+    "coreColor": "#F1FFFF",
+    "glowColor": "#34BCEE"
+  }
+}

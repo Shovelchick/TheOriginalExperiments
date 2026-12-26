@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "../.."
+		},
+		{
+			"path": "../../../Resources"
+		}
+	],
+	"settings": {
+		"workbench.colorTheme": "Cyberpunk",
+		"files.autoSave": "onFocusChange"
+	}
+}

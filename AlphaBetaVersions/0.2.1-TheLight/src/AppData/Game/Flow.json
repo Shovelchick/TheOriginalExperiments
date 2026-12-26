@@ -1,0 +1,4 @@
+{
+  "scenes": [ "StudioLogo", "Title", "Town" ],
+  "questions": { "Title": "exit", "Town": "leaveTown" }
+}

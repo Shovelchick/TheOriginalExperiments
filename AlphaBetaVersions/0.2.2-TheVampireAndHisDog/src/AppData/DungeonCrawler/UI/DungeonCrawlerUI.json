@@ -1,0 +1,56 @@
+{
+  "floor": "DungeonCrawler/DungeonMap/Floor01.json",
+  "question": "leaveDungeon",
+  "designWidth": 1280,
+  "designHeight": 720,
+  "font": "Game/Fonts/UiFont.json",
+  "backgroundColor": "#14100E",
+  "panelColor": "#2A211C",
+  "panelBorderColor": "#8C7A5B",
+  "textColor": "#F0EADB",
+  "dimTextColor": "#A89C86",
+  "view": {
+    "x": 24, "y": 24, "width": 832, "height": 520,
+    "depth": 4,
+    "nearDistance": 0.6,
+    "ceilingColor": "#2B2622",
+    "floorColor": "#3B342C",
+    "wallColor": "#E5E5E5",
+    "doorColor": "#7A4B2A",
+    "stoneTexture": "DungeonCrawler/Asset/StoneWall.png",
+    "editorCorner": 40,
+    "sideShadeFraction": 0.26,
+    "fogColor": "#0B0908",
+    "signColor": "#A9743C",
+    "signBorderColor": "#4A2E12",
+    "signWritingColor": "#2A1A0A",
+    "postColor": "#6B4423"
+  },
+  "log": { "x": 24, "y": 560, "width": 832, "height": 136, "textSize": 22, "lines": 4 },
+  "party": {
+    "x": 880, "y": 24, "width": 376, "memberHeight": 150, "gap": 12, "nameSize": 24,
+    "members": [
+      { "character": "Actor/Everwoven/CountVorhees/CountVorhees.json", "portrait": "Actor/Everwoven/CountVorhees/CountVorhees-Portrait.png" },
+      { "character": "Actor/Everwoven/Jeffery/Jeffery.json", "portrait": "Actor/Everwoven/Jeffery/Jeffery-Portrait.png" }
+    ]
+  },
+  "compass": { "x": 880, "y": 360, "width": 376, "height": 64, "textSize": 28 },
+  "debugMap": {
+    "x": 880, "y": 440, "width": 376, "height": 256, "padding": 10,
+    "floorColor": "#5A4B3D", "wallColor": "#33302A", "doorColor": "#C9772E", "oneWayColor": "#4FA3D9", "partyColor": "#C9A24B", "facingColor": "#F0EADB"
+  },
+  "text": {
+    "north": "NORTH", "east": "EAST", "south": "SOUTH", "west": "WEST", "facing": "FACING",
+    "bump": "Cold stone blocks the way.",
+    "ascend": "The party climbs the stair up to {0}.",
+    "sealedDown": "The stair down ends in a collapse."
+  },
+  "keys": {
+    "forward": { "keys": [ "W", "Up" ], "buttons": [ "DPadUp" ] },
+    "back": { "keys": [ "S", "Down" ], "buttons": [ "DPadDown" ] },
+    "strafeLeft": { "keys": [ "A" ], "buttons": [ "LeftShoulder" ] },
+    "strafeRight": { "keys": [ "D" ], "buttons": [ "RightShoulder" ] },
+    "turnLeft": { "keys": [ "Q", "Left" ], "buttons": [ "DPadLeft" ] },
+    "turnRight": { "keys": [ "E", "Right" ], "buttons": [ "DPadRight" ] }
+  }
+}

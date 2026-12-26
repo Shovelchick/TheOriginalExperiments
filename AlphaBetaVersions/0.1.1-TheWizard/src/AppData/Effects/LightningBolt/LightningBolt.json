@@ -1,0 +1,18 @@
+{
+  "flightSeconds": 0.08,
+  "arcHeight": 0,
+  "projectile": null,
+  "trail": null,
+  "explosionSeconds": 0.27,
+  "bursts": [],
+  "sparks": null,
+  "impactSound": "Effects/LightningBolt/Thunder.wav",
+  "electricArc": {
+    "lengthFraction": 1,
+    "width": 4.5,
+    "impactRadius": 60,
+    "coreColor": "#FAF8FF",
+    "glowColor": "#8478FF",
+    "branchDepth": 2
+  }
+}

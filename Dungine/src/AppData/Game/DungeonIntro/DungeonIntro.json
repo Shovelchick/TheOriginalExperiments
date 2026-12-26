@@ -1,0 +1,10 @@
+{
+  "font": "Game/Fonts/UiFont.json",
+  "message": "DUNGEON INTRO PLACEHOLDER",
+  "backgroundColor": "#000000",
+  "textColor": "#F0EADB",
+  "messageHeightFraction": 0.07,
+  "buttonText": "[CONTINUE]",
+  "buttonHeightFraction": 0.05,
+  "buttonBottomFraction": 0.08
+}

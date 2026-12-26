@@ -1,0 +1,8 @@
+{
+  "name": "Zombies",
+  "description": "A walking corpse in tattered clothes.",
+  "behavior": {
+    "castPriority": [ "HighestCost", "HighestAttack", "HighestDefense" ],
+    "slotPreference": [ "Destroy", "Open", "Other" ]
+  }
+}

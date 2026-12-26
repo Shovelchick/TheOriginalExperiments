@@ -1,0 +1,26 @@
+{
+  "name": "Dronningen",
+  "colors": ["Green"],
+  "title": "Queen of The Darkness",
+  "description": "The Queen of Werewolves has united most of Gracklecote’s monster clans to spread The Darkness.",
+  "biography": "Gracklecote's monster clans once pursued their own interests. Dronningen brought most of them together under her leadership and gave them a common cause: covering the entire land in The Darkness.\n\nThe illuminated settlements stand in her way, and she is willing to sacrifice them to achieve her goal. Count Vorhees defends those communities against her growing alliance.",
+  "deck": [
+    { "card": "UNLT-Fernbound_Basilisk", "copies": 3 },
+    { "card": "UNLT-Rooted_Dryad", "copies": 3 },
+    { "card": "UNLT-Glade_Panther", "copies": 3 },
+    { "card": "UNLT-Lichen_Wisp", "copies": 3 },
+    { "card": "UNLT-Loamy_Treant", "copies": 3 },
+    { "card": "UNLT-Thorned_Matron", "copies": 2 },
+    { "card": "UNLT-Hollowtree_Thistle", "copies": 2 },
+    { "card": "UNLT-Glade_Dryad", "copies": 2 },
+    { "card": "UNLT-Thicket_Treant", "copies": 1 },
+    { "card": "UNLT-Sprouting_Wisp", "copies": 2 },
+    { "card": "UNLT-Gather_Grove", "copies": 3 },
+    { "card": "UNLT-Tangle_the_Marsh", "copies": 2 },
+    { "card": "UNLT-Germinate_Vine", "copies": 2 },
+    { "card": "UNLT-Entwine_the_Burrow", "copies": 3 },
+    { "card": "UNLT-Germinate_the_Sap", "copies": 2 },
+    { "card": "UNLT-Mulch_Glen", "copies": 2 },
+    { "card": "UNLT-Bloom_the_Acorn", "copies": 2 }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "frames": "Dungine/Dungine-Frames.zip",
+  "framesPerSecond": 24,
+  "barColor": "#000000",
+  "sound": "Dungine/Dungine-Sound.wav",
+  "smoothFromFrame": 128
+}

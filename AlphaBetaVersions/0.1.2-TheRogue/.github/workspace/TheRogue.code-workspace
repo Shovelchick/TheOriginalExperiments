@@ -1,0 +1,11 @@
+{
+	"folders": [
+		{
+			"path": "../.."
+		}
+	],
+	"settings": {
+		"workbench.colorTheme": "Markdown Editor Dark",
+		"files.autoSave": "onFocusChange"
+	}
+}

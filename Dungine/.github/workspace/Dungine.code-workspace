@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"path": "../.."
+		},
+		{
+			"path": "../../../TheMakingOfDungine"
+		},
+		{
+			"path": "../../../Resources"
+		}
+	],
+	"settings": {
+		"workbench.colorTheme": "Winter is Coming (Dark Black)",
+		"files.autoSave": "onFocusChange"
+	}
+}

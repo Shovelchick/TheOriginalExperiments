@@ -1,0 +1,25 @@
+{
+  "width": 250,
+  "height": 350,
+  "textColor": "#F4EFE6",
+  "damagedColor": "#FF9A5C",
+  "boostedColor": "#7FD4FF",
+  "spentTint": "#C8C8C8",
+  "dimmedTint": "#808080",
+  "frames": {
+    "Purple": "Card/Frames/Purple.png",
+    "Red": "Card/Frames/Red.png",
+    "White": "Card/Frames/White.png",
+    "Blue": "Card/Frames/Blue.png",
+    "Green": "Card/Frames/Green.png",
+    "Colorless": "Card/Frames/Colorless.png"
+  },
+  "name": { "x": 18, "y": 36, "size": 18, "maxWidth": 168 },
+  "cost": { "x": 224, "y": 32, "size": 16 },
+  "type": { "x": 15, "y": 238, "size": 11, "maxWidth": 170 },
+  "rules": {
+    "x": 24, "y": 270, "size": 11, "lineHeight": 14, "maxWidth": 202,
+    "cutoutX": 192, "cutoutTop": 314, "cutoutGap": 6
+  },
+  "stats": { "x": 215, "y": 332, "size": 17 }
+}

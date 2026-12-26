@@ -1,0 +1,8 @@
+{
+  "name": "Rats",
+  "description": "Just your standard vermin.",
+  "behavior": {
+    "castPriority": [ "HighestCost", "HighestAttack", "HighestDefense" ],
+    "slotPreference": [ "Destroy", "Open", "Other" ]
+  }
+}

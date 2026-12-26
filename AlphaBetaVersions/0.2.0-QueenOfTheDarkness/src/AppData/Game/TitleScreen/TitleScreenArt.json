@@ -1,0 +1,23 @@
+{
+  "font": "Game/Fonts/FiligreeFont.json",
+  "textColor": "#000000",
+  "referenceWord": { "text": "DARKNESS", "imageWidth": 2304 },
+  "words": [
+    { "text": "VEIL", "file": "Game/TitleScreen/Veil.png", "sizeRatio": 0.42, "font": "Game/Fonts/RegaliaFont.json" },
+    { "text": "LOOM", "file": "Game/TitleScreen/Loom.png", "sizeRatio": 0.42, "font": "Game/Fonts/RegaliaFont.json" },
+    { "text": "QUEEN", "file": "Game/TitleScreen/Queen.png", "sizeRatio": 1.0 },
+    { "text": "OF THE", "file": "Game/TitleScreen/OfThe.png", "sizeRatio": 0.45 },
+    { "text": "DARKNESS", "file": "Game/TitleScreen/Darkness.png", "sizeRatio": 1.0 }
+  ],
+  "playButton": {
+    "font": "Game/Fonts/DisplayFont.json",
+    "text": "Play",
+    "capText": "Pl",
+    "file": "Game/TitleScreen/PlayButton.png",
+    "imageWidth": 432,
+    "imageHeight": 172,
+    "fontSize": 96,
+    "textColor": "#FFFFFF",
+    "backgroundColor": "#000000"
+  }
+}

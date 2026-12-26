@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "../.."
+		},
+		{
+			"path": "../../../Resources"
+		}
+	],
+	"settings": {
+		"workbench.colorTheme": "GitHub Dark High Contrast",
+		"files.autoSave": "onFocusChange"
+	}
+}

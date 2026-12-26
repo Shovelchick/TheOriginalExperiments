@@ -1,0 +1,25 @@
+{
+  "name": "Mordenhalden",
+  "title": "",
+  "description": "An old wizard who defends the Necroforest and still believes his former apprentice can be saved.",
+  "biography": "Mordenhalden taught Shagobeth before the Lich Queen drew his apprentice into her service. He saw what Shagobeth became and knows the danger he now poses to the Necroforest.\n\nEven after the betrayal, Mordenhalden believes there is still some good left in Shagobeth. He stands against his former apprentice without giving up hope that he can bring him back.",
+  "deck": [
+    { "card": "mist-wisp", "copies": 3 },
+    { "card": "tide-scout", "copies": 3 },
+    { "card": "glass-fox", "copies": 3 },
+    { "card": "drift-sprite", "copies": 3 },
+    { "card": "storm-adept", "copies": 3 },
+    { "card": "wave-weaver", "copies": 3 },
+    { "card": "cloud-raven", "copies": 3 },
+    { "card": "tempest-duelist", "copies": 2 },
+    { "card": "rift-sorcerer", "copies": 2 },
+    { "card": "tide-magus", "copies": 2 },
+    { "card": "stormcaller", "copies": 2 },
+    { "card": "arch-illusionist", "copies": 2 },
+    { "card": "abyssal-kraken", "copies": 1 },
+    { "card": "static-spark", "copies": 2 },
+    { "card": "quiet-reflection", "copies": 2 },
+    { "card": "study-the-tides", "copies": 2 },
+    { "card": "frost-needle", "copies": 2 }
+  ]
+}
