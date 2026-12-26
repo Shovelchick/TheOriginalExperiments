@@ -1,0 +1,22 @@
+[
+{"id":"UNB-001","name":"Hired Sellsword","cost":3,"atk":3,"hp":3,"rarity":"C","sub":"Mercenary","flavor":"Loyal until the coin runs out, and the coin is generous."},
+{"id":"UNB-002","name":"Roadside Peddler","cost":2,"atk":1,"hp":2,"rarity":"C","sub":"Merchant","ab":["OnPlay: Draw(1)"],"flavor":"Everything's for sale, including the directions."},
+{"id":"UNB-003","name":"Shardseeker","cost":3,"atk":2,"hp":3,"rarity":"U","sub":"Prospector","ab":["OnPlay: Ramp(1)"],"flavor":"Chasing the fallen moon one splinter at a time."},
+{"id":"UNB-004","name":"Skybound Wanderer","cost":3,"atk":2,"hp":3,"rarity":"C","sub":"Pilgrim","kw":["Soar"],"flavor":"He walks on air so the road can't follow him."},
+{"id":"UNB-005","name":"Waystone Golem","cost":4,"atk":3,"hp":4,"rarity":"C","sub":"Golem","kw":["Plated"],"flavor":"Every crossroads has one, and none of them move."},
+{"id":"UNB-006","name":"Lorekeeper of the Hollow","cost":3,"atk":2,"hp":2,"rarity":"U","sub":"Scholar","ab":["OnPlay: Search(Any,2)"],"flavor":"She's read everything, and half of it twice."},
+{"id":"UNB-007","name":"Mercenary Captain","cost":4,"atk":3,"hp":3,"rarity":"C","sub":"Mercenary","kw":["Quick"],"flavor":"Her contract has a very short list of exceptions."},
+{"id":"UNB-008","name":"Hollowmoon Drifter","cost":2,"atk":2,"hp":1,"rarity":"C","sub":"Drifter","kw":["Shade"],"flavor":"Moonlight is a very good place to not be seen."},
+{"id":"UNB-009","name":"Fallen Starbeast","cost":6,"atk":6,"hp":6,"rarity":"C","sub":"Beast","flavor":"It landed hard and woke up angry."},
+{"id":"UNB-010","name":"Relic Breaker","cost":5,"atk":5,"hp":4,"rarity":"U","sub":"Breaker","ab":["OnPlay: Destroy@Relic"],"flavor":"It's not that he hates old things. It's that they're in the way."},
+{"id":"UNB-011","name":"Aeris, the Shardwalker","type":"Champion","cost":5,"atk":4,"hp":4,"rarity":"R","sub":"Wanderer","kw":["Veil"],"ab":["OnPlay: Ramp(1)","Act 2 T: Draw(1)"],"flavor":"She follows the falling moon wherever it has already been."},
+{"id":"UNB-012","name":"Shardfall","type":"Spell","cost":3,"rarity":"U","ab":["OnPlay: Damage(2)@All"],"flavor":"The sky isn't picky about who it falls on."},
+{"id":"UNB-013","name":"Scholar's Wager","type":"Spell","cost":3,"rarity":"C","ab":["OnPlay: Draw(2)"],"flavor":"The odds were good. So were the books."},
+{"id":"UNB-014","name":"Moonfall Bolt","type":"Spell","cost":4,"rarity":"U","ab":["OnPlay: Damage(5)@EnemyAny"],"flavor":"Hollowmoon's last gift, delivered without ribbon."},
+{"id":"UNB-015","name":"Stand Fast","type":"Reaction","cost":2,"rarity":"C","ab":["OnPlay: Boost(0,3)@AllAlly"],"flavor":"No one retreats. The chair is broken anyway."},
+{"id":"UNB-016","name":"Wayfarer's Satchel","type":"Relic","cost":2,"rarity":"C","ab":["EndTurn if Hand<=1: Draw(1)"],"flavor":"Always one more thing in the bottom."},
+{"id":"UNB-017","name":"Hollowmoon Compass","type":"Relic","cost":2,"rarity":"U","ab":["Static: CostMod(-1,Creature)"],"flavor":"It always points to where the bargains are."},
+{"id":"UNB-018","name":"Shardstone Cache","type":"Relic","cost":3,"rarity":"C","ab":["Act T: GainShard(1)"],"flavor":"A fistful of fallen moon, humming faintly."},
+{"id":"UNB-019","name":"Crossroads Market","type":"Location","cost":3,"rarity":"U","ab":["StartTurn if Hand<=1: Draw(1)"],"flavor":"All roads end here. So do all wallets."},
+{"id":"UNB-020","name":"Fallen Moonshrine","type":"Location","cost":4,"rarity":"U","ab":["Static if MyTurn: Aura(1,0)@AllAlly"],"flavor":"Pilgrims leave with a little more edge than they arrived with."}
+]

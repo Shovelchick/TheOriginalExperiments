@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="RacingStreet2/RacingStreet2.csproj" />
+  <Project Path="RacingStreet2.Tests/RacingStreet2.Tests.csproj" />
+  <Project Path="tools/OsmCityTool/OsmCityTool.csproj" />
+</Solution>
