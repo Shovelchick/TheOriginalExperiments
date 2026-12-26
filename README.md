@@ -2,8 +2,6 @@
 
   <img src=".github/logo/TheOriginalExperiments.jpeg" alt="TheOriginalExperiments">
 
-</div>
-
 ## Games
 
 | Name | Description |
@@ -29,3 +27,4 @@
 | Alpha/Beta versions | Games |
 | Dungine | Game/engine |
 
+</div>
