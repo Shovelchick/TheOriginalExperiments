@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <EmbeddedResource Include="Data\*.json" />
+    <InternalsVisibleTo Include="CardGame.Tests" />
+  </ItemGroup>
+</Project>
