@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="SuperFightingFight.Core/SuperFightingFight.Core.csproj" />
+  <Project Path="SuperFightingFight/SuperFightingFight.csproj" />
+  <Project Path="SuperFightingFight.Tests/SuperFightingFight.Tests.csproj" />
+</Solution>
